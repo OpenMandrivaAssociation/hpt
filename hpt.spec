@@ -5,7 +5,7 @@
 Summary:	Highly Portable FTN Message Tosser
 Name:           hpt
 Version:        1.4.0
-Release:        0.%{pre}.2
+Release:        0.%{pre}.3
 License:	GPLv2+
 Group:		Networking/Other
 Source0:		http://downloads.sourceforge.net/husky/%{name}-%{fver}-%{pre}.tar.gz
